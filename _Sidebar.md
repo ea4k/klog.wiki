@@ -3,7 +3,7 @@
 ## Installation
 * [Installation on Windows](https://github.com/ea4k/klog/wiki/Installation-on-Windows)
 * [Installation on Linux](https://github.com/ea4k/klog/wiki/Installation-on-Linux)
-* [Installation on MacOS]()
+* [Installation on MacOS](https://github.com/ea4k/klog/wiki/Installation-on-MacOS)
 
 ## Usage
 * [[Logbook]]
