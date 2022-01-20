@@ -26,7 +26,8 @@
 * [QRZ Logbook]()
 
 ## Logbook / Callbook Integrations
-* [Callbook (HamQTH, QRZ) Integration]()
+* [LoTW (Log Of The World) Integration]()
+* [eQSL Integration]()
 * [Club Log Integration]()
 * [QRZ Logbook]()
 * [WSJT X Integration]()
