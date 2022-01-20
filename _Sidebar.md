@@ -6,11 +6,14 @@
 * [Installation on MacOS](https://github.com/ea4k/klog/wiki/Installation-on-MacOS)
 
 ## Usage
-* [[Logbook]]
+* [[Entering a QSO]]
 * [[Logging]]
 * [[Satellite QSOs]]
 * [[Search]]()
 * [[Statistics]]()
+* [[Awards]]()
+* [[Statistics]]()
+* [[DX Cluster]]()
 
 ## User Options
 * [[Station Profiles]]
