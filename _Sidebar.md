@@ -1,8 +1,8 @@
 # Contents
 ## Download
 ## Installation
-* [Installation on Windows](https://github.com/ea5wa/klog/wiki/Installation-in-Windows)
-* [Installation on Linux]()
+* [Installation on Windows](https://github.com/ea4k/klog/wiki/Installation-on-Windows)
+* [Installation on Linux](https://github.com/ea4k/klog/wiki/Installation-on-Linux)
 * [Installation on MacOS]()
 
 ## Usage
