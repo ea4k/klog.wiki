@@ -16,23 +16,23 @@
 * [DX Cluster]()
 
 ## User Options
-* [Station Profiles]
+* [Station Profiles]()
 * [Radio Interface]()
-* [ADIF Import / Export]
+* [ADIF Import / Export]()
 * [Logbook of The World]()
-* [eQSL]
-* [Clublog Upload]
+* [eQSL]()
+* [Clublog]()
 * [QRZ Logbook]()
 
 ## Logbook / Callbook Integrations
 * [Callbook (HamQTH, QRZ) Integration]()
 * [Club Log Integration]()
 * [QRZ Logbook]()
-* [WSJT X Integration]
+* [WSJT X Integration]()
 
 ## FAQ
-* [Frequently Asked Questions]
+* [Frequently Asked Questions]()
 
 ## Developer Information
-* [Development-Notes]
+* [Development-Notes]()
 * [License]()
