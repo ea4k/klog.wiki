@@ -11,7 +11,7 @@ You are invited Contribute to improve this manual.
 
 The user interface is really easy to understand. The Main Windows consists if three blocks:
 
-* **1 - Input Block**: Used to input all the QSO data. Also is used to show or edit a recorded QSO. Data is distributed in several tabs.
+* **1 - Input Block**: Used to enter all the QSO data. Also is used to show or edit a recorded QSO. Data is distributed in several tabs.
 
 * **2 - Info Block**: In this area we are going to see all the information about the Entity (Country) we are working during a QSO. There are also several tabs: Awards and Search. Search tab is very useful to see previous QSOs with the station we are talking with.
 
