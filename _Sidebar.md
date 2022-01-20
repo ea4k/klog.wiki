@@ -6,9 +6,9 @@
 * [Installation on MacOS](https://github.com/ea4k/klog/wiki/Installation-on-MacOS)
 
 ## Usage
-* [[Entering a QSO]]
-* [[Logging]]
-* [[Satellite QSOs]]
+* [[Entering a QSO]]()
+* [[Logging]]()
+* [[Satellite QSOs]]()
 * [[Search]]()
 * [[Statistics]]()
 * [[Awards]]()
