@@ -7,6 +7,7 @@
 
 ## Usage
 * [Entering a QSO]()
+* [Main Menu]()
 * [Logging]()
 * [Satellite QSOs]()
 * [Search]()
