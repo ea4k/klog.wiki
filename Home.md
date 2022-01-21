@@ -13,7 +13,7 @@ You are invited Contribute to improve this manual.
 ***
 
 
-The user interface is really easy to understand. The Main Windows consists if three blocks:
+KLog user interface is really easy to understand. The Main Windows consists if three blocks:
 
 * **1 - Input Block**: Used to enter all the QSO data. Also is used to show or edit a recorded QSO. Data is distributed in several tabs.
 
