@@ -1,6 +1,6 @@
 **KLog** is a free hamradio multiplatform logger software. 
 
-You can natively run KLog on Linux, macOS and Windows with exactly the same functionalities and user experience. Also, if the database is located in a cloud service (google drive, dropbox or similar) you can access you log from different devices.
+You can natively run KLog on Linux, macOS and Windows with exactly the same functionalities and user experience. Also, if the database is located in a cloud service (google drive, dropbox or similar) you can access you logbook from different devices.
 
 This wiki is intended to build a user manual, a reference to help the users to find information to learn how to use KLog and all it's features.
 
@@ -20,4 +20,4 @@ KLog user interface is really easy to understand. The Main Windows consists if t
 
 For FT-8 users, KLog can be linked with WSJT-X to receive automatically all the QSOs in real time. 
 
-KLog has complete integration with the main QSL online services: LoTW, eQSL, ClubLog and QRZ.com. You can easily upload your log to these services with just two mouse clicks.
+KLog has complete integration with the main QSL online services: LoTW, eQSL, ClubLog and QRZ.com. You can easily upload your logbook to these services with just two mouse clicks.
