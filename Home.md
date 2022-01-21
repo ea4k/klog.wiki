@@ -17,3 +17,5 @@ KLog user interface is really easy to understand. The Main Windows consists if t
 * **3 - Bottom Block**: We can see here by default our complete log. There also another tabs: DXCC and Cluster.
 
 ![](https://github.com/ea5wa/FotosWikiKLog/blob/main/MainWindow.jpg)
+
+KLog has complete integration with the main QSL online services: LoTW, eQSL, ClubLog and QRZ.com. You can easily upload your log to these services with just two mouse clicks.
