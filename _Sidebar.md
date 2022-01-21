@@ -1,6 +1,6 @@
 # Contents
 ## Download
-* [Download from GitHub]()
+* [Download from GitHub](https://github.com/ea4k/klog/wiki/Download-from-GitHub)
 * [Download from xyz server]()
 ## Installation
 * [Installation on Windows](https://github.com/ea4k/klog/wiki/Installation-on-Windows)
