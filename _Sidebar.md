@@ -1,5 +1,4 @@
 # Contents
-## [Download](https://github.com/ea4k/klog/wiki/Download)
 ## Installation
 * [Installation on Windows](https://github.com/ea4k/klog/wiki/Installation-on-Windows)
 * [Installation on Linux](https://github.com/ea4k/klog/wiki/Installation-on-Linux)
