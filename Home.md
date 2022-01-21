@@ -6,12 +6,7 @@ This wiki is intended to build a user manual, a reference to help the users to f
 
 You are invited Contribute to improve this manual.
 
-
 ***
-
-
-***
-
 
 KLog user interface is really easy to understand. The Main Windows consists if three blocks:
 
