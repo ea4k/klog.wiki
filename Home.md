@@ -1,6 +1,6 @@
 **KLog** is a free hamradio multiplatform logger software. 
 
-You can natively run KLog on Linux, macOS and Windows with exactly the same functionalities and user experience. Also, if the database is located in a cloud service (google drive, dropbox or similar) you can access you logbook from different devices.
+You can natively run KLog on Linux, macOS and Windows with exactly the same functionalities and user experience (**multiplatform**). Also, if the database is located in a cloud service (google drive, dropbox or similar) you can access you logbook from different devices.
 
 This wiki is intended to build a user manual, a reference to help the users to find information to learn how to use KLog and all it's features.
 
