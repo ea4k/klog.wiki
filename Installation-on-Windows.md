@@ -1,4 +1,4 @@
-First you have to look for the downloaded exe file in "Downloads" folder in your computer:
+First you have to look for the downloaded exe file in "**Downloads" folder** in your computer:
 
 ![](https://github.com/ea5wa/FotosWikiKLog/blob/main/Download-0.jpg)
 
