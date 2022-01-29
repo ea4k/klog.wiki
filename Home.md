@@ -4,7 +4,7 @@ You can natively run KLog on Linux, macOS and Windows with exactly the same func
 
 This wiki is intended to build a user manual, a reference to help the users to find information to learn how to use KLog and all it's features.
 
-You are invited Contribute to improve this manual.
+You are invited to continue improving this manual.
 
 ***
 
