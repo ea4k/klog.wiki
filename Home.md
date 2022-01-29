@@ -20,4 +20,6 @@ KLog user interface is really easy to understand. The Main Windows consists if t
 
 For FT-8 users, KLog can be linked with WSJT-X to receive automatically all the QSOs in real time. 
 
+![](https://github.com/ea5wa/FotosWikiKLog/blob/main/WSJT%20Integration.jpg)
+
 KLog has complete integration with the main QSL online services: LoTW, eQSL, ClubLog and QRZ.com. You can easily upload your logbook to these services with just two mouse clicks.
