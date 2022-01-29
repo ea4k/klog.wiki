@@ -2,7 +2,7 @@ First you have to look for the downloaded exe file in "**Downloads" folder** in 
 
 ![](https://github.com/ea5wa/FotosWikiKLog/blob/main/Download-0.jpg)
 
-Double-click on it, will start the installation process:
+Double-click on it, will start the installation process, just like any other windows software:
 
 ![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-1.jpg)
 
