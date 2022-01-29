@@ -6,4 +6,4 @@ Clicking on "**Releases**" will open the KLog Releases webpage on GitHub, where 
 
 ![](https://github.com/ea5wa/FotosWikiKLog/blob/main/Download-2.jpg)
 
-Depending on the Operating System you are using in your computer, you have to click on the correct link. Download will start automatically.
+Depending on the Operating System you are using in your computer, you have to click on the correct link. Download will start automatically, and the files will be saved in your computer.
