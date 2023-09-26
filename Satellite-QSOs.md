@@ -2,6 +2,6 @@ Making QSO Sats with KLog has been improved in the new versions. If you are work
 
 Is convenient if you check the option "Keep this data" in order to use this satellite name for all other QSOs during the remainder of the pass.
 
-**NOTE:** Mode is not automatically selected, it must be manually entered after selecting the satellite.
+**NOTE:** Band is automatically selected from the satellite database, but **Mode must be manually entered** after selecting the satellite.
 
 ![imagen](https://github.com/ea4k/klog/assets/54686689/2dc3b00f-ebb9-46b3-ab8c-daedb0b90537)
