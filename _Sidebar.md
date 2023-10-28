@@ -2,6 +2,7 @@
 ## Download
 * [Download from GitHub](https://github.com/ea4k/klog/wiki/Download-from-GitHub)
 * [Download from Google Drive](https://github.com/ea4k/klog/wiki/Download-from-GDrive)
+
 ## Installation
 * [Installation on Windows](https://github.com/ea4k/klog/wiki/Installation-on-Windows)
 * [Installation on Linux](https://github.com/ea4k/klog/wiki/Installation-on-Linux)
@@ -34,9 +35,9 @@
 * [WSJT X Integration](https://github.com/ea4k/klog/wiki/WSJT-Integration)
 
 ## FAQ
-* [Frequently Asked Questions]()
-* [More Frequent Actions]()
+* [Frequently Asked Questions](https://github.com/ea4k/klog/wiki/FAQ)
+* [More Frequent Actions](https://github.com/ea4k/klog/wiki/More-Frequent-Actions)
 
 ## Developer Information
-* [Development-Notes]()
-* [License]()
+* [Development-Notes](https://github.com/ea4k/klog/wiki/Development-Notes)
+* [License](https://github.com/ea4k/klog/wiki/License)
