@@ -11,7 +11,7 @@
 * [Entering a QSO]()
 * [Main Menu]()
 * [Logging]()
-* [Satellite QSOs]()
+* [Satellite QSOs](https://github.com/ea4k/klog/wiki/Satellite-QSOs)
 * [Search]()
 * [Statistics]()
 * [Awards]()
