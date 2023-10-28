@@ -8,7 +8,7 @@
 * [Installation on MacOS](https://github.com/ea4k/klog/wiki/Installation-on-MacOS)
 
 ## Usage
-* [Entering a QSO]()
+* [Entering a QSO](https://github.com/ea4k/klog/wiki/Entering-a-QSO)
 * [Main Menu]()
 * [Logging]()
 * [Satellite QSOs](https://github.com/ea4k/klog/wiki/Satellite-QSOs)
