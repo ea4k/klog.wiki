@@ -1,7 +1,7 @@
 # Contents
 ## Download
 * [Download from GitHub](https://github.com/ea4k/klog/wiki/Download-from-GitHub)
-* [Download from Google Drive]()
+* [Download from Google Drive](https://github.com/ea4k/klog/wiki/Download-from-GDrive)
 ## Installation
 * [Installation on Windows](https://github.com/ea4k/klog/wiki/Installation-on-Windows)
 * [Installation on Linux](https://github.com/ea4k/klog/wiki/Installation-on-Linux)
