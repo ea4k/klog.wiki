@@ -9,8 +9,8 @@
 
 ## Usage
 * [Entering a QSO](https://github.com/ea4k/klog/wiki/Entering-a-QSO)
-* [Main Menu]()
-* [Logging]()
+* [Main Menu](https://github.com/ea4k/klog/wiki/MainMenu)
+* [Logging](https://github.com/ea4k/klog/wiki/Logging)
 * [Satellite QSOs](https://github.com/ea4k/klog/wiki/Satellite-QSOs)
 * [Search]()
 * [Statistics]()
