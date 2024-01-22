@@ -6,3 +6,6 @@ Check the [win64-create-package.bat](https://raw.githubusercontent.com/ea4k/klog
 1. Install [Qt 5.15.12](https://www.qt.io/download-open-source) for Windows. Qt6 is still not tested for KLog.
 2. Install latest stable [Hamlib](http://hamlib.sourceforge.net/).
 3. Install the binaries for [OpenSSL](https://www.openssl.org) 
+
+Create a directory tree like the following 
+
