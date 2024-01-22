@@ -7,7 +7,7 @@ Check the [win64-create-package.bat](https://raw.githubusercontent.com/ea4k/klog
 2. Install latest stable [Hamlib](http://hamlib.sourceforge.net/).
 3. Install the binaries for [OpenSSL](https://www.openssl.org) 
 
-Create a directory tree like the following:
+Create a directory tree like the following (notice that "Documentos" means "Documents" in Spanish, you don't need to create the folder "Documentos", just use your normal Documents folder in your system:
 
 <img width="132" alt="win-devel-tree" src="https://github.com/ea4k/klog/assets/29511627/c62de406-a32e-4f2e-aa7d-9a8b681991cc">
 
