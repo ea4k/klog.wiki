@@ -31,10 +31,10 @@ KLog's user interface is really easy to understand. The Main Window consists of 
 
 * **3 - Bottom Block**: By default you see here your complete log. There are also other tabs: DXCC and Cluster.
 
-[ADD SCREENSHOT HERE: full KLog main window, with the three blocks (Input, Info, Bottom) numbered/highlighted as described above]
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/MainWindow.jpg)
 
 For FT8 users, KLog can be linked with WSJT-X to receive automatically all the QSOs in real time.
 
-[ADD SCREENSHOT HERE: KLog main window while receiving a QSO from WSJT-X, showing the WSJT-X window alongside KLog]
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/WSJT%20Integration.jpg)
 
 KLog has complete integration with the main QSL online services: LoTW, eQSL, Clublog and QRZ.com. You can easily upload your logbook to these services with just two mouse clicks. See [Online Service Integrations](LoTW) for details.

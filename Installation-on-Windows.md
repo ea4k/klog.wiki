@@ -6,17 +6,17 @@ First, look for the downloaded exe file in the **Downloads** folder in your comp
 
 Double-click on it. This will start the installation process, just like any other Windows software:
 
-![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-1.jpg)
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-1.jpg)
 
-![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-2.jpg)
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-2.jpg)
 
-![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-3.jpg)
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-3.jpg)
 
-![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-4.jpg)
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-4.jpg)
 
-![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-5.jpg)
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-5.jpg)
 
-![](https://github.com/ea5wa/FotosWikiKLog/blob/main/instalacion-6.jpg)
+![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-6.jpg)
 
 Once the installation finishes, launch KLog from the Start Menu or the desktop shortcut. The first time you start it, the [First Run / Setup Wizard](First-Run-Setup-Wizard) will guide you through the initial configuration.
 
