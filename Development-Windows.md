@@ -31,3 +31,5 @@ GitHub
 |     |--> openssl
 |     |  |--> libcrypto-1_1-x64.dll
 |     |  |--> libssl-1_1-x64.dll
+
+If you just want to *run* KLog on Windows rather than build it, see [Installation on Windows](Installation-on-Windows) instead. See [Development Notes](Development-Notes) for general contribution guidelines.

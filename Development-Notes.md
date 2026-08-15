@@ -1,16 +1,22 @@
-# MS Windows development environment.
+# Development Notes
 
-Check the [win64-create-package.bat](https://raw.githubusercontent.com/ea4k/klog/master/devscripts/win64-create-package.bat) file. It will help you to setup the dev environment.
-If you have any suggestion to the dev environment, please let us know, we are open to any improvement.
+This page is the entry point for anyone who wants to build KLog from source or contribute code. Pick your platform for detailed setup steps:
 
-## Requirements
-1. Install [Qt 6.8.3](https://www.qt.io/download-open-source) for Windows. Qt6 is still not tested for KLog.
-2. Install latest stable [Hamlib](http://hamlib.sourceforge.net/).
-3. Install the binaries for [OpenSSL 1.1.1](https://wiki.openssl.org/index.php/Binaries) 
+* [Building on Linux](Development-Linux)
+* [Building on Windows](Development-Windows)
+* [Building on macOS](Development-macOS)
 
-Create a directory tree like the following (notice that "Documentos" means "Documents" in Spanish, you don't need to create the folder "Documentos", just use your normal Documents folder in your system:
+## General notes
 
-<img width="132" alt="win-devel-tree" src="https://github.com/ea4k/klog/assets/29511627/c62de406-a32e-4f2e-aa7d-9a8b681991cc">
+* KLog is built with **CMake** and **Qt6** (a `qmake`-based build was used historically; CMake is the current supported build system — see the per-OS pages).
+* Source: [github.com/ea4k/klog](https://github.com/ea4k/klog).
+* Devscripts used for packaging (e.g. [win64-create-package.bat](https://raw.githubusercontent.com/ea4k/klog/master/devscripts/win64-create-package.bat)) live under the `devscripts` folder of the repository.
+* If you have suggestions to improve the developer setup or these instructions, please let us know — see [Troubleshooting](Troubleshooting) for how to get in touch.
 
-Copy the DLL files of the openssl you installed before in the openssl folder.
+## Contributing
 
+Patches may be submitted by [forking](https://help.github.com/search/?utf8=%E2%9C%93&q=forking) the KLog repository, making your changes, and opening a [pull request](https://help.github.com/search/?utf8=%E2%9C%93&q=pull+request).
+
+KLog includes tests under the `tests` folder; new functionality should include appropriate tests before it is released.
+
+See [License](License) for licensing and translation contributions.
