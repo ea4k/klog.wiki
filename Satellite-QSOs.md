@@ -10,4 +10,4 @@ Is convenient if you check the option "Keep this data" in order to use this sate
 
 The list of satellites (name, downlink, uplink, modes) is maintained in [Settings → Satellites](Settings#satellites), where you can add, edit or remove satellites, or import/export your own list. Use **Update Satellite Data** (Tools menu) to refresh the built-in satellite database.
 
-[ADD SCREENSHOT HERE: Satellites tab in the Input Block, with a satellite selected and "Keep this data" checked]
+<img width="677" height="221" alt="imagen" src="https://github.com/user-attachments/assets/16b00d01-1c1b-4068-8b5d-cfa2cacb421d" />
