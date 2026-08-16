@@ -19,13 +19,13 @@ Your personal and station data, used to fill in every QSO and every upload to on
 
 This information (callsign, operators, dates, station callsign per log) can also be managed per-logbook — see [Station Profiles](Station-Profiles) and [Logs](#logs) below.
 
-[ADD SCREENSHOT HERE: User Data setup page with callsign, address, locator, antennas, rig fields]
+<img width="788" height="647" alt="imagen" src="https://github.com/user-attachments/assets/c94fa645-1d76-43c4-aadf-b489b16b867e" />
 
 ## Band & Mode
 
 Two simple lists — **Bands** and **Modes** — used to enable/disable which bands and modes appear in the band/mode selectors while logging. Untick the ones you never use to keep the dropdowns short.
 
-[ADD SCREENSHOT HERE: Band & Mode setup page with the Bands and Modes checklists]
+<img width="787" height="643" alt="imagen" src="https://github.com/user-attachments/assets/482c54f3-de2c-416a-b689-96be3484f1fa" />
 
 ## Radio Interface (Hamlib)
 
@@ -40,7 +40,7 @@ KLog can read the frequency/mode directly from your radio through [Hamlib](http:
 
 Once active, the frequency read from the radio is shown live in the main window, and selecting a band while Hamlib is *not* active makes KLog default to the lower band-edge frequency. See [Radio Interfaces](Radio-Interfaces) for day-to-day usage and [Entering a QSO](Entering-a-QSO) for how this interacts with logging.
 
-[ADD SCREENSHOT HERE: Hamlib setup page with radio model, Serial/Network connection settings, and the Test button]
+<img width="787" height="645" alt="imagen" src="https://github.com/user-attachments/assets/816a2df4-3dd2-4c6a-8d9a-0728a15714dd" />
 
 ## DX Cluster
 
@@ -55,7 +55,7 @@ Configuration for the built-in DX Cluster client (Telnet cluster) and the DX Ass
 
 See [DX Cluster](DXCluster) for how to actually connect to a cluster and use the spot list day-to-day.
 
-[ADD SCREENSHOT HERE: DX Cluster setup page listing configured servers and the spot filter checkboxes]
+<img width="789" height="645" alt="imagen" src="https://github.com/user-attachments/assets/674a43c2-d538-4ade-8ffb-95d8d268a01f" />
 
 ## Satellites
 
@@ -65,7 +65,7 @@ Manage the satellite database used by [Satellite QSOs](Satellite-QSOs):
 * **Import** / **Export** your satellite list to/from a file.
 * **Update Satellite Data** (also available from the Tools menu) refreshes the built-in satellite list.
 
-[ADD SCREENSHOT HERE: Satellites setup page with the satellite list and New/Edit/Remove/Import/Export buttons]
+<img width="781" height="644" alt="imagen" src="https://github.com/user-attachments/assets/e6aaec75-c5a0-4dc6-bf01-b4e1141d4a98" />
 
 ## Subdivisions & Awards Data
 
