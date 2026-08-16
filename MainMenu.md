@@ -1,6 +1,6 @@
 KLog's main window has a menu bar with three menus: **File**, **Tools**, and **Help**.
 
-[ADD SCREENSHOT HERE: KLog main window with the File menu open, showing all its entries]
+<img width="500" height="410" alt="imagen" src="https://github.com/user-attachments/assets/58832cc5-b5eb-43dc-8e3b-8541e8bcccef" />
 
 ## File menu
 
@@ -31,7 +31,7 @@ The Tools menu groups the online-service and utility submenus:
 * **Settings ...** — opens the Setup dialog. See [Settings](Settings).
 * **TEST: Advanced search ...** — experimental advanced search feature.
 
-[ADD SCREENSHOT HERE: Tools menu open, showing the QSL/LoTW/ClubLog/eQSL/QRZ.com submenus]
+<img width="459" height="366" alt="imagen" src="https://github.com/user-attachments/assets/3bd0e745-0654-434e-a343-21db06681335" />
 
 ## Help menu
 
@@ -45,4 +45,5 @@ The Tools menu groups the online-service and utility submenus:
 * **Ctrl+D** — Delete the selected QSO.
 * **F1** — open the online manual (this wiki).
 
-[ADD SCREENSHOT HERE: Help menu open]
+<img width="276" height="210" alt="imagen" src="https://github.com/user-attachments/assets/f324c41e-3c0d-4aec-956c-04f19ca9b209" />
+
