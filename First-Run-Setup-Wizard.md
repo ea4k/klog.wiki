@@ -14,7 +14,7 @@ The wizard shows the KLog license information and asks you to **Acknowledge** th
 
 KLog needs the DX entities database (`cty.csv`) to identify the country/entity of the stations you work, show award status, etc. The wizard offers to **Download** this data now.
 
-<img width="495" height="386" alt="imagen" src="https://github.com/user-attachments/assets/45d09c9e-62cf-46eb-85c1-104dc1fe9b2c" />
+<img align="center" width="495" height="386" alt="imagen" src="https://github.com/user-attachments/assets/45d09c9e-62cf-46eb-85c1-104dc1fe9b2c" />
 
 Click **Download** to fetch it immediately (recommended), or **Ignore** to skip this step and do it later from [Settings → World / Entity Editor](Settings#world--entity-editor).
 
