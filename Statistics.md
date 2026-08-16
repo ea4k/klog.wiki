@@ -6,7 +6,7 @@ Open **Tools → Stats** (see [Main Menu](MainMenu)) to see a set of charts summ
 * **Worked / Confirmed status**, **Worked / Sent status**, **Sent / Confirmed status** — pie charts of your QSL progress.
 * **Satellite DXCC status**, **Satellite grid status** — the same kind of breakdown restricted to satellite QSOs.
 
-[ADD SCREENSHOT HERE: Statistics window with the chart tabs, e.g. "QSO per band" and "QSO per year" visible]
+<img width="1438" height="882" alt="imagen" src="https://github.com/user-attachments/assets/404df3c5-8102-4f75-b529-0a72718b6a6b" />
 
 These statistics are computed from your current logbook data, so the more complete your QSL status (LoTW/eQSL/ClubLog/QRZ.com fields — see [Online Service Integrations](LoTW)) and entity data ([Settings → World / Entity Editor](Settings#world--entity-editor)) are, the more accurate the charts will be.
 
