@@ -1,6 +1,6 @@
 The first time you start KLog, a **Setup Wizard** ("Welcome to KLog!") walks you through the minimum configuration needed before you can start logging.
 <p align="center">
-<img width="496" height="389" alt="imagen" src="https://github.com/user-attachments/assets/7da62c17-6480-47f8-bbde-2c5a2c8c5bd9" />
+<img width="496" height="389" alt="imagen" style="border: 2px solid grey;" src="https://github.com/user-attachments/assets/7da62c17-6480-47f8-bbde-2c5a2c8c5bd9" />
 </p>
 The wizard explains: *"Before you can start using KLog, you will be asked to: enter your callsign, CQ zone, etc. and main configuration."* It also reminds you that KLog is free software, and that it supports QSL management, import and export of ADIF and Cabrillo file formats, and many other features.
 
