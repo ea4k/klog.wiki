@@ -18,7 +18,7 @@ Removing a log deletes every QSO it contains — KLog asks for confirmation firs
 
 The bottom block of the main window shows the QSOs of the current log (or, when searching, of all logs — see [Search](Search)). You can choose which ADIF fields are shown as columns from the **Log View** page in [Settings → Logs](Settings#logs).
 
-[ADD SCREENSHOT HERE: bottom log table with several QSOs and column headers visible]
+<img width="728" height="323" alt="imagen" src="https://github.com/user-attachments/assets/0c93169b-fca7-4ac2-857e-42cab1107324" />
 
 Click on a QSO row to load it back into the Input Block for viewing or editing.
 
