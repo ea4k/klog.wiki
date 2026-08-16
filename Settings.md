@@ -67,17 +67,6 @@ Manage the satellite database used by [Satellite QSOs](Satellite-QSOs):
 
 <img width="781" height="644" alt="imagen" src="https://github.com/user-attachments/assets/e6aaec75-c5a0-4dc6-bf01-b4e1141d4a98" />
 
-## Subdivisions & Awards Data
-
-Manages the reference files (`.awa`) used to score awards that depend on regional subdivisions (e.g. US states, Spain provinces, etc. depending on the award):
-
-* **New**, **Edit**, **Remove** a references entry.
-* **Import new** — import an `.awa` Award reference file.
-
-Fields shown per entity: **ID**, **DXCC**, **CQ Zone**, **ITU Zone**, **Name**, **End Date** (if the reference is discontinued/deleted).
-
-[ADD SCREENSHOT HERE: Subdivisions setup page showing the imported award/subdivision reference files]
-
 ## World / Entity Editor
 
 Manages the DXCC "world" database (`cty.csv`) that KLog uses to recognize entities, continents, zones and to compute bearing/distance for each contact:
@@ -88,7 +77,8 @@ Manages the DXCC "world" database (`cty.csv`) that KLog uses to recognize entiti
 
 This is the same data the [First Run Wizard](First-Run-Setup-Wizard) offers to download on first start.
 
-[ADD SCREENSHOT HERE: World / Entity Editor setup page with the special callsigns list and Import/Export World buttons]
+<img width="774" height="622" alt="imagen" src="https://github.com/user-attachments/assets/e18283ed-e7cd-41a4-a5cb-8086b7ab9c35" />
+
 
 ## Online Services (eLog)
 
@@ -99,7 +89,7 @@ Credentials and default behavior for the QSL/logbook online services. Each servi
 * **ClubLog** — **Activate ClubLog**, ClubLog email, ClubLog password, ClubLog App password, select the default option for new QSOs in Clublog, **Check automatically**. See [Clublog](Clublog).
 * **QRZ.com** — **Activate QRZ.com**, **LogBook Key**, **Paying Subscriber** / **Check it if you are paying for a qrz.com subscription**, **Check in Qrz.com all Calls as they are entered**, select the default option for new QSOs in QRZ.com. See [QRZ Logbook](QRZLogbook).
 
-[ADD SCREENSHOT HERE: Online Services (eLog) setup page showing the LoTW/eQSL/ClubLog/QRZ.com tabs with their credential fields]
+<img width="770" height="624" alt="imagen" src="https://github.com/user-attachments/assets/1d2d0d81-734a-448a-9f7c-3cbde1eb1516" />
 
 ## UDP / WSJT-X
 
@@ -113,7 +103,7 @@ Enables the UDP server KLog uses to talk to **WSJT-X** (and compatible software)
 
 See [WSJT-X / UDP Integration](WSJT-Integration) for the full setup and usage walkthrough.
 
-[ADD SCREENSHOT HERE: UDP setup page with the Start UDP Server checkbox, port and multicast address fields]
+<img width="775" height="625" alt="imagen" src="https://github.com/user-attachments/assets/1ade5a5a-bd12-405f-b9f4-be414c003e7a" />
 
 ## Logs
 
@@ -125,7 +115,7 @@ KLog logbooks can hold several independent **logs** (e.g. one per callsign, per 
 
 See [Logging](Logging) for day-to-day use of multiple logs.
 
-[ADD SCREENSHOT HERE: Logs setup page listing the existing logs with New/Edit/Remove buttons]
+<img width="775" height="625" alt="imagen" src="https://github.com/user-attachments/assets/4380c7e1-eeb2-44e5-a31d-ce0c9443646f" />
 
 ## Colors
 
@@ -135,7 +125,7 @@ Customize how QSOs are highlighted in the log and award views:
 * **Dark Mode** / **Light Mode** toggle.
 * Per-status colors: **New One** (ATNO — All Time New One), **Worked in this band** (worked but not confirmed), **Confirmed in this band**, and the **Default color**.
 
-[ADD SCREENSHOT HERE: Colors setup page with the palette selector and color swatches for New One / Worked / Confirmed]
+<img width="774" height="620" alt="imagen" src="https://github.com/user-attachments/assets/656b6b2f-2e1b-46d5-8cad-c8da04b7533c" />
 
 ## Miscellaneous
 
@@ -158,7 +148,7 @@ General behavior options that don't fit elsewhere:
 * **Move DB** — relocate the database file (`logbook.dat`) to another directory (e.g. a cloud-synced folder such as Google Drive or Dropbox, to access your log from multiple devices — see the note on the [Home](Home) page).
 * **Log level** — verbosity of KLog's internal debug log.
 
-[ADD SCREENSHOT HERE: Miscellaneous setup page showing the general options and the Move DB button]
+<img width="773" height="619" alt="imagen" src="https://github.com/user-attachments/assets/b9dabc76-869f-4650-9078-ccfade1732c1" />
 
 ---
 
