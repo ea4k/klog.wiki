@@ -29,7 +29,6 @@ The Tools menu groups the online-service and utility submenus:
 * **Update Satellite Data**. See [Settings → Satellites](Settings#satellites).
 * **KLog folder** — opens the data folder of KLog.
 * **Settings ...** — opens the Setup dialog. See [Settings](Settings).
-* **TEST: Advanced search ...** — experimental advanced search feature.
 
 <img width="459" height="366" alt="imagen" src="https://github.com/user-attachments/assets/3bd0e745-0654-434e-a343-21db06681335" />
 
