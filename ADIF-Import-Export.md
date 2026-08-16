@@ -28,6 +28,6 @@ In [Settings → Miscellaneous](Settings#miscellaneous) you can configure:
 * **Use this default filename** — always save to the same file rather than asking each time; set the path with **Browse**.
 * **Delete always temp ADIF file after uploading QSOs** — KLog creates a temporary ADIF file when uploading to online services (LoTW/eQSL/ClubLog/QRZ.com); enable this to have it removed automatically afterwards.
 
-[ADD SCREENSHOT HERE: Miscellaneous settings page highlighting the "Save ADIF on exit" and default filename options]
+<img width="1042" height="472" alt="imagen" src="https://github.com/user-attachments/assets/0928b4e6-20ef-4c8a-8987-74d212a3b3fe" />
 
 See also [LoTW](LoTW) (which also supports importing an LoTW-format file directly, via **File → Import from LoTW ...**) and [Logging](Logging).
