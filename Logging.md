@@ -10,7 +10,7 @@ The active log determines which QSOs appear in the bottom log table and which st
 * **Comments**.
 * A read-only **QSOs** count.
 
-[ADD SCREENSHOT HERE: log selector in the main window / toolbar, showing more than one log available]
+<img width="688" height="176" alt="imagen" src="https://github.com/user-attachments/assets/d366db26-5ffd-49a2-b37d-7f215ae1afbe" />
 
 Removing a log deletes every QSO it contains — KLog asks for confirmation first, so make sure you have exported anything you want to keep (see [ADIF Import / Export](ADIF-Import-Export)).
 
