@@ -4,7 +4,7 @@ KLog's configuration lives in one **Setup** dialog, opened from the **Tools** me
 
 > The field names below are taken from the current KLog source code. Minor wording may differ slightly between versions — please update this page if you spot a difference with your installed version.
 
-[ADD SCREENSHOT HERE: the Setup dialog with the list of setting pages/tabs visible on the left or top]
+<img width="1048" height="159" alt="imagen" src="https://github.com/user-attachments/assets/47432f71-4795-4556-9386-a9951031dc6e" />
 
 ## User Data & Station Profile
 
