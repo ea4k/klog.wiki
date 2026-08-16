@@ -1,6 +1,6 @@
 The **Search** tab (in the Info Block) lets you look up previous QSOs — very useful during a QSO to check if you already worked that station, on which bands/modes, and its QSL status.
 
-[ADD SCREENSHOT HERE: Search tab with a callsign searched and matching previous QSOs listed]
+<img width="578" height="484" alt="imagen" src="https://github.com/user-attachments/assets/c2bf6497-c487-46b9-b05c-ec1d1158b776" />
 
 ## Searching
 
@@ -11,10 +11,11 @@ The **Search** tab (in the Info Block) lets you look up previous QSOs — very u
 
 ## Working with results
 
-* Click a result row to load that past QSO.
+* Double click a result to send that QSO to the edit box.
+* Right Click a result row to load that past QSO.
 * **Export Highlighted** — export the selected search results to an ADIF file.
 * Delete a QSO from the results (KLog will ask "Are you sure?" before removing it).
 
-[ADD SCREENSHOT HERE: Search results context menu / export button]
+<img width="579" height="474" alt="imagen" src="https://github.com/user-attachments/assets/88279b73-9c63-4e9b-8c20-6e5b6c208235" />
 
 See also [Logging](Logging) for managing the underlying logs, and [ADIF Import / Export](ADIF-Import-Export) for exporting search results.
