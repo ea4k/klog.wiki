@@ -2,8 +2,6 @@ Installing KLog on a Windows system is easy: just double-click on the installer 
 
 First, look for the downloaded exe file in the **Downloads** folder in your computer (see [Download from GitHub](Download-from-GitHub) or [Download from Google Drive](Download-from-GDrive) if you haven't downloaded it yet):
 
-[ADD SCREENSHOT HERE: Windows Downloads folder showing the KLog installer .exe file]
-
 Double-click on it. This will start the installation process, just like any other Windows software:
 
 ![](https://raw.githubusercontent.com/ea5wa/FotosWikiKLog/main/instalacion-1.jpg)
